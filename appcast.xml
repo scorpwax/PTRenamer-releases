@@ -3,6 +3,38 @@
     <channel>
         <title>PT Renamer</title>
         <item>
+            <title>1.1.7</title>
+            <pubDate>Sat, 28 Nov 2026 22:24:56 -0600</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.7/PT-Renamer-1.1.7.zip" length="10881725" type="application/octet-stream" sparkle:edSignature="O+N8xDfMhUVeH9P9yOvOMBhO5ZTESLF20wBwaRYrh1T6ODsybr+3JJAVK1Nj2kSXIdKWOVzomAMbGsfm+Au2Bg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.7/PT%20Renamer11-10.delta" sparkle:deltaFrom="10" length="936966" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cEKt4vo5YSstkLiEFynOQ9k3ONnGM+ARWDY+lOTT58eU+Po1rXhukacWONbzLmRHIP89coHg+q8JLvahDKBLAg=="/>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.7/PT%20Renamer11-9.delta" sparkle:deltaFrom="9" length="1384994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v2dItttrpSbPq0893ZgD1xFdsPaaND5u/eIcEA6nwRyg6/9xAPEAeeStRCPX5wY5y4kPxBnyAOumZ7gcYjBNDA=="/>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.7/PT%20Renamer11-8.delta" sparkle:deltaFrom="8" length="1475498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dqGizwKthGmPBnsdUbe++pq3msFi90bhlfXFsSL4keb+SGUupqCBCr3zAzAHznK5oi3v+QB3828Vno2NitHSBA=="/>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.7/PT%20Renamer11-7.delta" sparkle:deltaFrom="7" length="1435278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bdWPvFK9xFguU+TT2jpId0RE0FFplgEAxxskZF3cDCS6MjV1RftGY9vKiPmBkTg3kCQRqkvy9TKlwuN9UFQjDA=="/>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.7/PT%20Renamer11-6.delta" sparkle:deltaFrom="6" length="1488434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qtPAkw5lTTCbim1yCk3911msk5+XqEIFeakmphCqYzbhUXLjf3Nu76QS9Zj41F0vxgoBzI6h7XvT0eYnMiGEDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.1.6</title>
+            <pubDate>Sat, 28 Nov 2026 21:36:38 -0600</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.6/PT-Renamer-1.1.6.zip" length="10872969" type="application/octet-stream" sparkle:edSignature="Y3vb+o3KuAFdd+djaeYDMerua4m53N7aVwIKeRZ5h5/R9/O2vXnyVEVP9NwMqE2eH5GYuNaLeGofYRBBEBpkCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.6/PT%20Renamer10-9.delta" sparkle:deltaFrom="9" length="1407278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QfLpG/Q8PnPxFyaCKnyZW2yGh3nvjgQ8CCruSKf+Cvcw/d0rM1aczSQu/Z2efSVET8HoOS+LIKI7x8Bh1mUWBw=="/>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.6/PT%20Renamer10-8.delta" sparkle:deltaFrom="8" length="1414150" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aUsPlCFqJxiJTyGaHynJfoVH0PVonUaSUD3TAeqtk0iwedGjn6sX0/bdRrtHMN2Amr0/FJG4YrMmicrmdA1hAA=="/>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.6/PT%20Renamer10-7.delta" sparkle:deltaFrom="7" length="1465770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KctkWUnlG7U9WM8vIGxu1Hzss4BwTwm4oS3uFYsBGVPuFzfPHn8HmkWVbfr3QPUriobKhoFjmAewfFu+XnE3Dg=="/>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.6/PT%20Renamer10-6.delta" sparkle:deltaFrom="6" length="1464766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6YR6OFdK2uLAVEjyMIl9hQPJ53ORJXfgStRWOe7dVDNhGCcqwUk4aa8xn5GNYm2BiemVRP9SVD3/me04qe6RAg=="/>
+                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.6/PT%20Renamer10-5.delta" sparkle:deltaFrom="5" length="1482902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+2StUyRzakgBgwdtQxPgspzFdTu+dTMmFh8jFlPEvgSK75IeLVnICnqKrK0gDbC3hRbHEVCXetOY+ZBw3vz5CQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.5</title>
             <pubDate>Thu, 19 Nov 2026 19:39:58 -0600</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -16,38 +48,6 @@
                 <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.5/PT%20Renamer9-6.delta" sparkle:deltaFrom="6" length="1078274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BayNvzzqXdBkEzUh37+560KWSv2J2zyh6wUjdNwfKtB2vhrtr7lVGg3FwM9NBQrPbJjmi7SPrTArNKHSYlVbAw=="/>
                 <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.5/PT%20Renamer9-5.delta" sparkle:deltaFrom="5" length="1172794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SR4H0P+nIe277gPQG3XqboNME6C/ysESZD7jyMYd3TbVOgnD8/MfasNuoo0BR6q6tvBnv6EMAnfPjZxx7OwRCw=="/>
                 <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.5/PT%20Renamer9-4.delta" sparkle:deltaFrom="4" length="2467734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fsFsjJzMkoRI+1J+IQgV+rozyxCvhhDbPNaVdbPZWNmi9IsWIjBX2qxBXemLyHZaCZtKEZ2pkqSH78pO4zXoBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.4</title>
-            <pubDate>Thu, 19 Nov 2026 19:32:58 -0600</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.4/PT-Renamer-1.1.4.zip" length="10812882" type="application/octet-stream" sparkle:edSignature="vofOwgmgM7/i4136/HT+eQRoVj48VeEg9uXl2YxIhUg+w9a+JZxVLYh99fijs6dtkjOXM4v5NoVpFK9GXq5YBw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.4/PT%20Renamer8-7.delta" sparkle:deltaFrom="7" length="989410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sRuSYX3w7P0YCIA0Xv91P6NvjQveUaOO7tTx4gxeOcTjAlwuNd7TuXEfxuHJUV1qmT4YsCuWhtGrhyRGVKQqCA=="/>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.4/PT%20Renamer8-6.delta" sparkle:deltaFrom="6" length="1021782" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/yeo+LhbhCSJWdvsE7LzHcPK+qAivJpnV9Yna6w1TOy+K6ecezMsXi7A7USIZyt+DXVf+n7iT2hKjkhkEPwrCg=="/>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.4/PT%20Renamer8-5.delta" sparkle:deltaFrom="5" length="1167142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wSDoneNRgRoSW9o7W7SlyXdcpCdXW+2orLiA6z8Q0dXg+8ipbxAW20oXqRqmy/F7QfLTkHrRXma3FzvSy3InDA=="/>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.4/PT%20Renamer8-4.delta" sparkle:deltaFrom="4" length="2503722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mc8XBLqLuOXi9Ty8l1m4XEeTBsoZNdclEDkxb+DwlFRe23BRjw67hf/OC/aUEpM5OIPKvaasUFlEdaFFuyHdBQ=="/>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.4/PT%20Renamer8-3.delta" sparkle:deltaFrom="3" length="2562250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/u25J23qVMRLq68TueSaaxdFgtcK5uabci55wwF74yISkPKoA5R5Sm2GL0NtS2S5XiUQ7d/O9ASyoW9ValvWAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.3</title>
-            <pubDate>Thu, 19 Nov 2026 17:24:53 -0600</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.3/PT-Renamer-1.1.3.zip" length="10797388" type="application/octet-stream" sparkle:edSignature="//IkSmR+7wo2cD+3SDyFsATSk1jy3AdXcEy6H/cEkTjYvn/sJ2PyJ69zbxgVnUbcsZKN3rWurWydbrbQzfZwDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.3/PT%20Renamer7-6.delta" sparkle:deltaFrom="6" length="660654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oPfAD2PCjLYH1HIycahdVUPaFvV85+D0iVbytxVvXDECnOl1FebT/87GKIm+pZPA6SyAAQhAV2ESydFx7uzEAg=="/>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.3/PT%20Renamer7-5.delta" sparkle:deltaFrom="5" length="1013358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xc9/FT7XX/U3lLCbGb6+S0rc66RA6rYlwvpfNIfCmV8mFAxEoPyV+j9Byov2URbrnGttN4ks4u7gA4Zas2ONCQ=="/>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.3/PT%20Renamer7-4.delta" sparkle:deltaFrom="4" length="2488358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gqNZFiLJNTRs88C18xRvvb6gJU9uD2K6OmDSLLCX7lY6ZugOkX9gnI4JYAv/zbgUxj2TA3vCCCqtFiFAJP3+Dg=="/>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.3/PT%20Renamer7-3.delta" sparkle:deltaFrom="3" length="2573730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="G5BFRKQi3Ztyx4yrpwieqeOF+wwQgvpipLB/0WsEXUQGZ3OU5yZXQXcfgbdXkQQww2X7yfvsjFKizaVVcrbrAw=="/>
-                <enclosure url="https://github.com/scorpwax/PTRenamer-releases/releases/download/v1.1.3/PT%20Renamer7-2.delta" sparkle:deltaFrom="2" length="2585526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="98HuoutzOOKT6fhu1fpIioc3uED61EQJiPzEkTCfeWDnFgnWwGU+g2+qkM8n/JJfzzMsiPpSJCTq5Y/tv/VdDA=="/>
             </sparkle:deltas>
         </item>
         <item>
